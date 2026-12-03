@@ -2,6 +2,15 @@ return {
     checkInCost = 2000, -- Price for using the hospital check-in system
     minForCheckIn = 2, -- Minimum number of people with the ambulance job to prevent the check-in system from being used
 
+    -- The city's medical jobs. Del Perro Sands has two: SAMS, the ambulance service, and LSMC, the
+    -- hospital's own staff. Both use the duty point, the stash, the armory and the lifts. A job
+    -- added here must also be of type 'ems' in the job list, which is what the rest of the script
+    -- checks.
+    emsJobs = { 'sams', 'lsmc' },
+
+    -- The job whose account takes the check-in fee: the hospital's.
+    checkInSociety = 'lsmc',
+
     locations = { -- Various interaction points
         duty = {
             vec3(311.18, -599.25, 43.29),
@@ -19,7 +28,7 @@ return {
             {
                 shopType = 'AmbulanceArmory',
                 name = 'Armory',
-                groups = { ambulance = 0 },
+                groups = { sams = 0, lsmc = 0 },
                 inventory = {
                     { name = 'radio', price = 0 },
                     { name = 'bandage', price = 0 },
@@ -45,7 +54,7 @@ return {
                 label = 'Personal stash',
                 weight = 100000,
                 slots = 30,
-                groups = { ambulance = 0 },
+                groups = { sams = 0, lsmc = 0 },
                 owner = true, -- Set to false for group stash
                 location = vec3(309.78, -596.6, 43.29)
             }

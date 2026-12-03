@@ -318,7 +318,7 @@ if config.useTarget then
                         label = locale('text.duty'),
                         onSelect = toggleDuty,
                         distance = 2,
-                        groups = 'ambulance',
+                        groups = sharedConfig.emsJobs,
                     }
                 }
             })
@@ -342,7 +342,7 @@ if config.useTarget then
                             openStash(i)
                         end,
                         distance = 2,
-                        groups = 'ambulance',
+                        groups = sharedConfig.emsJobs,
                     }
                 }
             })
@@ -367,7 +367,7 @@ if config.useTarget then
                                 openArmory(i, ii)
                             end,
                             distance = 1.5,
-                            groups = 'ambulance',
+                            groups = sharedConfig.emsJobs,
                         }
                     }
                 })
@@ -394,7 +394,7 @@ if config.useTarget then
                         label = locale('text.el_main'),
                         onSelect = function() teleportToMainElevator(i) end,
                         distance = 1.5,
-                        groups = 'ambulance',
+                        groups = sharedConfig.emsJobs,
                     }
                 }
             })
@@ -423,7 +423,7 @@ if config.useTarget then
                         label = locale('text.el_roof'),
                         onSelect = function() teleportToRoofElevator(i) end,
                         distance = 1.5,
-                        groups = 'ambulance',
+                        groups = sharedConfig.emsJobs,
                     }
                 }
             })

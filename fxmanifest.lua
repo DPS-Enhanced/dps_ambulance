@@ -1,9 +1,16 @@
 fx_version 'cerulean'
 game 'gta5'
 
-description 'qbx_ambulancejob'
-repository 'https://github.com/Qbox-project/qbx_ambulancejob'
+name 'dps_ambulance'
+author 'DPS Enhanced. A port of qbx_ambulancejob by the Qbox Project.'
+description 'The ambulance job for Del Perro Sands: hospital check-in, beds, revive, treatment, the medics\' garage, stash and armory. A port of qbx_ambulancejob.'
+repository 'https://github.com/DPS-Enhanced/dps_ambulance'
 version '1.0.0'
+license 'GPL-3.0-or-later'
+
+-- This resource takes the place of qbx_ambulancejob. Scripts that call exports.qbx_ambulancejob
+-- keep working because of this line. Do not run qbx_ambulancejob next to it.
+provide 'qbx_ambulancejob'
 
 ox_lib 'locale'
 

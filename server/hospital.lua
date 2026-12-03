@@ -99,7 +99,7 @@ local function billPlayer(src)
 	if not player then return end
 
 	if not player.Functions.RemoveMoney('bank', sharedConfig.checkInCost, 'respawned-at-hospital') then return end
-	config.depositSociety('ambulance', sharedConfig.checkInCost)
+	config.depositSociety(sharedConfig.checkInSociety, sharedConfig.checkInCost)
 	TriggerClientEvent('hospital:client:SendBillEmail', src, sharedConfig.checkInCost)
 end
 
