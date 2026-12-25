@@ -1,6 +1,10 @@
 # qbx_ambulancejob
 EMS job for Qbox. Health, injuries, bleeding, last stand and death are handled by [qbx_medical](https://github.com/Qbox-project/qbx_medical); this resource adds the EMS job, hospitals and medical items on top of it.
 
+## Credit
+
+This is a port of [qbx_ambulancejob](https://github.com/Qbox-project/qbx_ambulancejob) by the Qbox Project.
+
 ## Dependencies
 - [qbx_core](https://github.com/Qbox-project/qbx_core)
 - [qbx_medical](https://github.com/Qbox-project/qbx_medical)
